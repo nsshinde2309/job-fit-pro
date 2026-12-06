@@ -2,7 +2,7 @@
 
 Agent Skills (SKILL.md) that help job seekers in any field check job fit, review their resume and prepare applications. India first. Free and open source (MIT).
 
-> Status: early draft, private while in development. Scores are guidance, not predictions of shortlisting. Rubrics are generated per user and are not expert reviewed.
+> Status: early draft, private while in development. All six skills are drafted but only job-fit-check and resume-check have been run on an assistant. Scores are guidance, not predictions of shortlisting. Rubrics are generated per user and are not expert reviewed.
 
 ## Skills
 
@@ -10,14 +10,14 @@ Agent Skills (SKILL.md) that help job seekers in any field check job fit, review
 |---|---|---|
 | `job-fit-check` | Check how well your resume fits a job description | Draft |
 | `resume-check` | Review ATS safety, structure, bullets and keywords | Draft |
-| `resume-rewrite` | Rewrite or tailor your resume | Planned |
-| `profile-audit` | Improve LinkedIn and Naukri profiles | Planned |
-| `company-research` | Research a company before applying | Planned |
-| `interview-prep` | Prepare for interviews | Planned |
+| `resume-rewrite` | Rewrite or tailor your resume | Draft |
+| `profile-audit` | Improve LinkedIn and Naukri profiles | Draft |
+| `company-research` | Research a company before applying | Draft |
+| `interview-prep` | Prepare for interviews | Draft |
 
 ## Install
 
-Each skill is a separate zip, so install only what you need. Get the zips from the Releases page (`job-fit-check.zip`, `resume-check.zip`) or build them yourself (see Develop).
+Each skill is a separate zip, so install only what you need. Get the zips from the Releases page (one per skill) or build them yourself (see Develop).
 
 ### Claude (claude.ai, Desktop, mobile)
 1. Open Settings > Capabilities and make sure **Create and edit files** (code execution) is on. Skills need it.
