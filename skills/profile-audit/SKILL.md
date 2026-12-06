@@ -8,7 +8,10 @@ description: Use when someone shares a LinkedIn or Naukri profile (PDF, text or 
 Self-contained. Checklists are in `references/linkedin-checklist.md` and `references/naukri-checklist.md`. They are general guidance, not checked against the sites' current rules; say so.
 
 ## Method
-1. Get the profile as a LinkedIn PDF export, pasted sections or screenshots, and/or Naukri text or screenshots. Ask for the target role and field; optionally the resume to compare. Never ask for login details.
+1. Ask the user to share the profile, before auditing. Say it in these words:
+   - LinkedIn: "Please upload your profile PDF (on your profile, choose More, then Save to PDF) and screenshots of your headline and banner area, About, Featured, and Skills, since the PDF can leave some of these out."
+   - Naukri: "Naukri has no profile download, so please share screenshots of each section: resume headline, profile summary, key skills, employment, education, IT skills, projects, and desired job details. Scroll the page and capture all of it."
+   If the user shares only one site, audit that one. If they share only a link, say you cannot open logged-in pages and ask for the PDF or screenshots. Also ask for the target role and field; optionally the resume to compare. Never ask for login details. Menu names change; if the user cannot find them, ask them to copy and paste the text of each section instead.
 2. Say what you could and could not see (screenshots may hide sections; a PDF export omits some fields).
 3. Apply the checklist for each site: headline, About or summary, experience, skills or key skills, education, certifications, projects or featured items, and for Naukri the resume headline, desired job details and profile completeness.
 4. Keywords: the terms recruiters in the user's field and target search for. Mark each present or missing, and add one only if the user honestly has it.

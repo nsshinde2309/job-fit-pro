@@ -39,6 +39,7 @@ Start a new chat and attach your resume.
 
 - `job-fit-check`: attach your resume, paste the job description and ask "Do I fit this job? Should I apply?" It shows the field, level, rubric and requirement list first and waits for you to confirm. If your resume is thin, it asks about your projects and stack.
 - `resume-check`: attach your resume and ask "Check my resume", optionally with a job description.
+- `profile-audit`: upload your LinkedIn profile PDF (More, then Save to PDF) plus screenshots of headline, About, Featured and Skills. For Naukri, share screenshots of each section, as it has no profile download. Never share your login.
 
 For consistent results, confirm the proposed list without changes and save the rubric block it offers.
 
