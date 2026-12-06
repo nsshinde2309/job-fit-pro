@@ -2,7 +2,7 @@
 
 Agent Skills that check job fit for any field and level, India first. Private while in development.
 
-Status: `job-fit-check` is drafted. Planned: resume-check, profile-audit, company-research, interview-prep, resume-rewrite.
+Status: `job-fit-check` drafted (with candidate profile intake). Planned: resume-check, profile-audit, company-research, interview-prep, resume-rewrite.
 
 ## Develop
     python3 -m unittest discover -s tests -v
